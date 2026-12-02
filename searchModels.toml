@@ -1,27 +1,27 @@
-search_folder = "/home/"
-destination_folder = "/home/"
+search_folder = "/home/jan/local/home/jan/development/cad/spice_models/TI"
+destination_folder = "/home/jan/local/home/jan/development/cad/KiCad-Spice-Library-master/Scripts"
 check_recursive = false
 check_model = true
 check_subckt = true
 history = [
-    "DL3038A",
-    "BB",
-    "DL3038A",
-    "OPAMP",
-    "OPAMP1",
-    "VC1",
-    "D1N752",
-    "SUB614",
-    "FZT",
-    "SUB614",
-    "FZT",
+    "UCC21",
+    "21750",
+    "163",
+    "40106",
+    "BF245",
+    "LM393",
+    "2SK3666",
+    "BF998",
+    "BF98",
+    "BF960",
+    "BFT93",
 ]
 history_length = "11"
 decode_priority = [
-    "utf-8",
     "shift_jis",
     "ISO-8859-15",
     "Windows-1252",
+    "utf-8",
 ]
 
 [search_subckt]
